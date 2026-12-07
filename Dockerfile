@@ -1,1 +1,0 @@
-FROM python:3.11-slim ثم WORKDIR /app ثم COPY requirements.txt . ثم RUN pip install --no-cache-dir -r requirements.txt ثم COPY server.py . ثم EXPOSE 8080 ثم CMD ["uvicorn", "server:app", "--host", "0.0.0.0", "--port", "8080"]،
